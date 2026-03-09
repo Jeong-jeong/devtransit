@@ -1,0 +1,22 @@
+{
+  "name": "devtransit",
+  "owner": {
+    "name": "Jeong-jeong"
+  },
+  "metadata": {
+    "description": "AI 기반 개발자 이직 준비 시스템. 코테/CS/면접/이력서를 체계적으로 관리합니다."
+  },
+  "plugins": [
+    {
+      "name": "transit",
+      "source": "./plugins/transit",
+      "description": "AI 기반 개발자 이직 준비 시스템. 코딩 테스트, CS 지식, 모의 면접, 이력서 코칭을 Claude Code slash command로 관리합니다.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jeong-jeong"
+      },
+      "license": "MIT",
+      "keywords": ["career", "interview", "coding-test", "cs-knowledge", "resume", "korean"]
+    }
+  ]
+}
