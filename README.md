@@ -30,17 +30,20 @@ Claude Code에서:
 
 ## 시작하기
 
+설치 후 이것만 실행하세요:
+
 ```
-1. /transit:setup     → 프로필 설정 (연차, 직무, 목표 기업 등)
-2. /transit:target    → 목표 기업 리서치
-3. /transit:plan      → 맞춤 로드맵 생성
-4. /transit:dashboard → 대시보드로 현황 확인
+/transit:start
 ```
+
+프로필 설정 → 기업 리서치 → 로드맵 생성 → 대시보드까지 순서대로 안내합니다.
+이미 완료된 단계는 자동으로 건너뜁니다.
 
 ## 스킬 목록
 
 | 명령어 | 설명 | 사용 예시 |
 |--------|------|-----------|
+| `/transit:start` | **시작** — 설정~대시보드 올인원 | `/transit:start` |
 | `/transit:dashboard` | 대시보드 — 전체 진행 현황 | `/transit:dashboard` |
 | `/transit:setup` | 초기 프로필 설정 | `/transit:setup` |
 | `/transit:plan` | 맞춤 로드맵 생성 | `/transit:plan` |
