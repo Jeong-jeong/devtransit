@@ -3,7 +3,7 @@ description: "주간 리뷰. 한 주간의 학습 진행 상황을 분석하고 
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
 ---
 
-# DevPivot Review — 주간 리뷰
+# Pivot Review — 주간 리뷰
 
 한 주간의 학습 데이터를 분석하고 피드백과 다음 주 계획을 제공합니다.
 
@@ -24,7 +24,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
 - `~/.claude/pivot/roadmap.md` — 로드맵 (있으면)
 
 데이터가 없는 항목은 "아직 활동 없음"으로 표시합니다.
-프로필이 없으면 `/pivot-setup`을 안내합니다.
+프로필이 없으면 `/pivot:setup`을 안내합니다.
 
 ### 2. 주간 성과 분석
 
@@ -32,7 +32,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  DevPivot 주간 리뷰       {날짜범위}
+  Pivot 주간 리뷰       {날짜범위}
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 📊 이번 주 요약
@@ -110,7 +110,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
   목: {구체적 태스크}
   금: {구체적 태스크}
   토: {구체적 태스크}
-  일: 주간 리뷰 (/pivot-review)
+  일: 주간 리뷰 (/pivot:review)
 
 💡 이번 주 팁
   "{상황에 맞는 동기부여 또는 전략 조언}"

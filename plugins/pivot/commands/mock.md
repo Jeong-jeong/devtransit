@@ -1,21 +1,21 @@
 ---
-description: "AI 모의 면접. 기술/행동/시스템디자인 면접을 시뮬레이션합니다. 사용법: /pivot-mock [--type tech|behavioral|design] [--target 카카오]"
+description: "AI 모의 면접. 기술/행동/시스템디자인 면접을 시뮬레이션합니다. 사용법: /pivot:mock [--type tech|behavioral|design] [--target 카카오]"
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Bash, Glob]
 ---
 
-# DevPivot Mock — AI 모의 면접
+# Pivot Mock — AI 모의 면접
 
 목표 기업 스타일에 맞는 모의 면접을 AskUserQuestion 기반으로 시뮬레이션합니다.
 
 ## 사용법
 
 ```
-/pivot-mock                          # 종합 면접
-/pivot-mock --type tech              # 기술 면접만
-/pivot-mock --type behavioral        # 행동(컬처핏) 면접만
-/pivot-mock --type design            # 시스템 디자인 면접만
-/pivot-mock --target 카카오           # 기업 맞춤 면접
-/pivot-mock --resume ./resume.md     # 이력서 기반 면접
+/pivot:mock                          # 종합 면접
+/pivot:mock --type tech              # 기술 면접만
+/pivot:mock --type behavioral        # 행동(컬처핏) 면접만
+/pivot:mock --type design            # 시스템 디자인 면접만
+/pivot:mock --target 카카오           # 기업 맞춤 면접
+/pivot:mock --resume ./resume.md     # 이력서 기반 면접
 ```
 
 ## 데이터 경로

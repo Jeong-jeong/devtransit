@@ -1,20 +1,20 @@
 ---
-description: "CS 지식 퀴즈. 간격 반복 학습으로 면접 대비 CS 개념을 다집니다. 사용법: /pivot-cs [--topic 네트워크] [--review]"
+description: "CS 지식 퀴즈. 간격 반복 학습으로 면접 대비 CS 개념을 다집니다. 사용법: /pivot:cs [--topic 네트워크] [--review]"
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Bash, Glob]
 ---
 
-# DevPivot CS — 면접식 CS 딥다이브
+# Pivot CS — 면접식 CS 딥다이브
 
 면접관처럼 꼬리질문으로 근본까지 파고드는 CS 학습. 단순 암기가 아닌 **"왜?"를 끝까지 추적**합니다.
 
 ## 사용법
 
 ```
-/pivot-cs                       # 오늘의 추천 토픽
-/pivot-cs --topic 네트워크       # 특정 토픽
-/pivot-cs --review              # 복습 큐 (얕았던 개념 재출제)
-/pivot-cs --all                 # 전체 토픽 현황
-/pivot-cs --save                # 현재 대화에서 배운 CS 내용을 저장
+/pivot:cs                       # 오늘의 추천 토픽
+/pivot:cs --topic 네트워크       # 특정 토픽
+/pivot:cs --review              # 복습 큐 (얕았던 개념 재출제)
+/pivot:cs --all                 # 전체 토픽 현황
+/pivot:cs --save                # 현재 대화에서 배운 CS 내용을 저장
 ```
 
 ## 데이터 경로
@@ -204,7 +204,7 @@ AskUserQuestion으로:
 코테 풀이나 대화 도중 CS 개념을 배웠을 때, 해당 내용을 자동으로 추적합니다.
 
 ### 트리거 조건
-`/pivot-cs --save` 명령 시 또는 코테/대화 세션 종료 시 자동 판단:
+`/pivot:cs --save` 명령 시 또는 코테/대화 세션 종료 시 자동 판단:
 - 대화에서 CS 관련 질문/답변이 오갔는지 확인
 - 새로 배운 개념이 있으면 저장 제안
 
@@ -227,4 +227,4 @@ AskUserQuestion으로:
 - **절대 단순 객관식을 내지 않는다.** 면접관처럼 서술형 + 꼬리질문으로만 진행한다.
 - 답변이 맞아도 "왜?"를 물어서 근본 이해를 확인한다.
 - 사용자가 막히면 바로 정답을 알려주지 말고, 힌트로 유도한다.
-- 대화 중 배운 CS 개념은 `/pivot-cs --save` 또는 세션 종료 시 자동 저장을 제안합니다.
+- 대화 중 배운 CS 개념은 `/pivot:cs --save` 또는 세션 종료 시 자동 저장을 제안합니다.

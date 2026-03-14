@@ -1,21 +1,21 @@
 ---
-description: "코딩 테스트 학습. 개념 → 퀴즈 → 문제 풀이 → 코드 실행 → 코칭 루프. 사용법: /pivot-algo [--topic dp] [--target 카카오] [--drill] [--mock]"
+description: "코딩 테스트 학습. 개념 → 퀴즈 → 문제 풀이 → 코드 실행 → 코칭 루프. 사용법: /pivot:algo [--topic dp] [--target 카카오] [--drill] [--mock]"
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Bash, Glob, Grep, WebSearch]
 ---
 
-# DevPivot Algo — 코딩 테스트 학습
+# Pivot Algo — 코딩 테스트 학습
 
 개념 학습 → 개념 퀴즈 → 문제 풀이 → 코드 실행/테스트 → 코칭의 완전한 학습 루프를 CLI에서 제공합니다.
 
 ## 사용법
 
 ```
-/pivot-algo                     # 현재 수준 기반 추천 토픽
-/pivot-algo --topic dp          # 특정 주제 집중
-/pivot-algo --target 카카오      # 기업 맞춤 문제 세트
-/pivot-algo --drill             # 약점 영역 반복 드릴
-/pivot-algo --mock              # 시간 제한 모의고사
-/pivot-algo --review            # 풀었던 문제 복습
+/pivot:algo                     # 현재 수준 기반 추천 토픽
+/pivot:algo --topic dp          # 특정 주제 집중
+/pivot:algo --target 카카오      # 기업 맞춤 문제 세트
+/pivot:algo --drill             # 약점 영역 반복 드릴
+/pivot:algo --mock              # 시간 제한 모의고사
+/pivot:algo --review            # 풀었던 문제 복습
 ```
 
 ## 데이터 경로

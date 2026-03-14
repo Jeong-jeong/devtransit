@@ -1,9 +1,9 @@
 ---
-description: "DevPivot 초기 프로필 설정. 이직 준비를 위한 기본 정보를 수집합니다."
+description: "Pivot 초기 프로필 설정. 이직 준비를 위한 기본 정보를 수집합니다."
 allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob]
 ---
 
-# DevPivot Setup — 초기 프로필 설정
+# Pivot Setup — 초기 프로필 설정
 
 이직 준비를 위한 프로필을 설정합니다. AskUserQuestion을 사용하여 대화형으로 정보를 수집하고, `~/.claude/pivot/profile.json`에 저장합니다.
 
@@ -121,7 +121,7 @@ mkdir -p ~/.claude/pivot/{targets,algo/problems,cs,mock/sessions,resume,debriefs
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  DevPivot 설정 완료!
+  Pivot 설정 완료!
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 프로필 요약:
@@ -133,12 +133,12 @@ mkdir -p ~/.claude/pivot/{targets,algo/problems,cs,mock/sessions,resume,debriefs
   기업: [targetCompanies]
 
 다음 단계:
-  /pivot-target <기업명>  → 목표 기업 리서치
-  /pivot-plan            → 맞춤 로드맵 생성
-  /pivot-algo            → 코딩 테스트 학습 시작
+  /pivot:target <기업명>  → 목표 기업 리서치
+  /pivot:plan            → 맞춤 로드맵 생성
+  /pivot:algo            → 코딩 테스트 학습 시작
 ```
 
 ## 주의사항
 - 모든 데이터는 `~/.claude/pivot/`에 로컬 저장됩니다.
-- 프로필은 언제든 `/pivot-setup`을 다시 실행하여 수정할 수 있습니다.
+- 프로필은 언제든 `/pivot:setup`을 다시 실행하여 수정할 수 있습니다.
 - 한국어로 모든 안내를 진행합니다.

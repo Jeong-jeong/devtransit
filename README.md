@@ -1,4 +1,4 @@
-# DevPivot
+# Pivot
 
 **AI 기반 개발자 이직 준비 시스템**
 
@@ -22,10 +22,10 @@ Claude Code에서:
 
 ```bash
 # 1. 마켓플레이스 추가
-/plugin marketplace add Jeong-jeong/devpivot
+/plugin marketplace add Jeong-jeong/pivot
 
 # 2. 플러그인 설치
-/plugin install pivot@devpivot
+/plugin install pivot@pivot
 ```
 
 ## 시작하기
@@ -136,7 +136,7 @@ Claude Code에서:
 > /pivot:dashboard
 
 ╔══════════════════════════════════════╗
-║         DevPivot 대시보드          ║
+║         Pivot 대시보드          ║
 ╠══════════════════════════════════════╣
 ║  Day 15 / 180                       ║
 ║  전체 진행률: ████████░░ 42%         ║

@@ -3,7 +3,7 @@ description: "맞춤 이직 로드맵 생성. 프로필과 목표 기업 데이�
 allowed-tools: [AskUserQuestion, Read, Write, Glob]
 ---
 
-# DevPivot Plan — 맞춤 로드맵 생성
+# Pivot Plan — 맞춤 로드맵 생성
 
 프로필, 목표 기업, 현재 수준을 종합하여 개인 맞춤 로드맵을 생성합니다.
 
@@ -15,7 +15,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 - `~/.claude/pivot/targets/*.md` — 리서치된 기업 정보
 - `~/.claude/pivot/progress.json` — 현재 진행 상황 (있으면)
 
-프로필이 없으면 `/pivot-setup` 안내.
+프로필이 없으면 `/pivot:setup` 안내.
 
 ### 2. 로드맵 변수 결정
 
@@ -35,7 +35,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 월별로 구분하여 계획을 세웁니다:
 
 ```markdown
-# DevPivot 로드맵
+# Pivot 로드맵
 
 프로필: {role} {experience} | 목표: {targetTimeline}
 기업: {targetCompanies}
@@ -64,7 +64,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 ## 주간 루틴
 - 월~금: 코테 1문제 + CS 퀴즈 10분
 - 토: 모의 면접 1회 or 시스템 디자인
-- 일: 주간 리뷰 (/pivot-review)
+- 일: 주간 리뷰 (/pivot:review)
 
 ## 오늘의 할 일
 - □ {구체적 태스크 1}

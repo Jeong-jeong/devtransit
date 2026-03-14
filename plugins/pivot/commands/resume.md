@@ -1,17 +1,17 @@
 ---
-description: "이력서 분석 & 코칭. 이력서 파일을 읽어 개선점을 제안하고 기업별 맞춤 버전을 생성합니다. 사용법: /pivot-resume [파일경로]"
+description: "이력서 분석 & 코칭. 이력서 파일을 읽어 개선점을 제안하고 기업별 맞춤 버전을 생성합니다. 사용법: /pivot:resume [파일경로]"
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Grep]
 ---
 
-# DevPivot Resume — 이력서 분석 & 코칭
+# Pivot Resume — 이력서 분석 & 코칭
 
 이력서 파일을 읽어 분석하고, 목표 기업에 맞는 개선점을 코칭합니다.
 
 ## 사용법
 
 ```
-/pivot-resume ./resume.md          # 특정 파일 분석
-/pivot-resume                      # 기존 이력서 확인/수정
+/pivot:resume ./resume.md          # 특정 파일 분석
+/pivot:resume                      # 기존 이력서 확인/수정
 ```
 
 ## 실행 프로세스
@@ -43,7 +43,7 @@ targets/ 파일이 있으면 기업별 맞춤 조언:
 
 ### 5. 면접 예상 질문 생성
 이력서 내용 기반으로 5~10개 예상 질문 생성.
-`/pivot-mock --resume`와 연동됩니다.
+`/pivot:mock --resume`와 연동됩니다.
 
 ### 6. 저장
 분석 결과를 `~/.claude/pivot/resume/analysis.json`에 저장.

@@ -1,4 +1,9 @@
-# DevPivot — 시작
+---
+description: "이직 준비 올인원 시작. 프로필 설정 → 기업 리서치 → 로드맵 → 대시보드까지 순서대로 안내합니다."
+allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, WebSearch, WebFetch]
+---
+
+# Pivot — 시작
 
 이직 준비를 처음부터 끝까지 안내하는 단일 진입점입니다.
 현재 상태를 파악하고, 아직 안 된 단계부터 순서대로 진행합니다.
@@ -103,7 +108,7 @@ profile.json, targets/*.md, progress.json을 읽고 맞춤 로드맵을 생성�
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  DevPivot 대시보드         Day {N} / {목표일수}
+  Pivot 대시보드         Day {N} / {목표일수}
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 📊 전체 진행률: {프로그레스바} {퍼센트}%

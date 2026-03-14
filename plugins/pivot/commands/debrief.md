@@ -1,17 +1,17 @@
 ---
-description: "면접 복기 기록. 실제 면접 후 질문/답변을 기록하고 약점을 분석합니다. 사용법: /pivot-debrief [기업명]"
+description: "면접 복기 기록. 실제 면접 후 질문/답변을 기록하고 약점을 분석합니다. 사용법: /pivot:debrief [기업명]"
 allowed-tools: [AskUserQuestion, Read, Write, Glob]
 ---
 
-# DevPivot Debrief — 면접 복기
+# Pivot Debrief — 면접 복기
 
 실제 면접 후 질문, 답변 수준, 느낀 점을 기록하고 약점 패턴을 분석합니다.
 
 ## 사용법
 
 ```
-/pivot-debrief 카카오       # 특정 기업 면접 복기
-/pivot-debrief              # 기업명을 물어봄
+/pivot:debrief 카카오       # 특정 기업 면접 복기
+/pivot:debrief              # 기업명을 물어봄
 ```
 
 ## 실행 프로세스
@@ -65,8 +65,8 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 수집한 데이터를 기반으로:
 - 못 답변한 질문들의 패턴 분석 (CS 부족? 프로젝트 설명 부족? 등)
 - 다음 면접 전 보강할 구체적 항목
-- `/pivot-mock`에 반영할 질문 유형 제안
-- `/pivot-cs`에 추가할 토픽 제안
+- `/pivot:mock`에 반영할 질문 유형 제안
+- `/pivot:cs`에 추가할 토픽 제안
 
 ### 5. 저장
 
