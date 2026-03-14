@@ -3,7 +3,7 @@ description: "맞춤 이직 로드맵 생성. 프로필과 목표 기업 데이�
 allowed-tools: [AskUserQuestion, Read, Write, Glob]
 ---
 
-# DevTransit Plan — 맞춤 로드맵 생성
+# DevPivot Plan — 맞춤 로드맵 생성
 
 프로필, 목표 기업, 현재 수준을 종합하여 개인 맞춤 로드맵을 생성합니다.
 
@@ -11,11 +11,11 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 
 ### 1. 데이터 수집
 
-- `~/.claude/transit/profile.json` — 연차, 직무, 코테 수준, 목표 시기, 목표 기업
-- `~/.claude/transit/targets/*.md` — 리서치된 기업 정보
-- `~/.claude/transit/progress.json` — 현재 진행 상황 (있으면)
+- `~/.claude/pivot/profile.json` — 연차, 직무, 코테 수준, 목표 시기, 목표 기업
+- `~/.claude/pivot/targets/*.md` — 리서치된 기업 정보
+- `~/.claude/pivot/progress.json` — 현재 진행 상황 (있으면)
 
-프로필이 없으면 `/transit-setup` 안내.
+프로필이 없으면 `/pivot-setup` 안내.
 
 ### 2. 로드맵 변수 결정
 
@@ -35,7 +35,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 월별로 구분하여 계획을 세웁니다:
 
 ```markdown
-# DevTransit 로드맵
+# DevPivot 로드맵
 
 프로필: {role} {experience} | 목표: {targetTimeline}
 기업: {targetCompanies}
@@ -64,7 +64,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 ## 주간 루틴
 - 월~금: 코테 1문제 + CS 퀴즈 10분
 - 토: 모의 면접 1회 or 시스템 디자인
-- 일: 주간 리뷰 (/transit-review)
+- 일: 주간 리뷰 (/pivot-review)
 
 ## 오늘의 할 일
 - □ {구체적 태스크 1}
@@ -74,7 +74,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Glob]
 
 ### 4. 저장
 
-`~/.claude/transit/roadmap.md`에 저장합니다.
+`~/.claude/pivot/roadmap.md`에 저장합니다.
 
 ### 5. 기존 로드맵이 있으면
 

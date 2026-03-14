@@ -1,30 +1,30 @@
 ---
-description: "코딩 테스트 학습. 개념 → 퀴즈 → 문제 풀이 → 코드 실행 → 코칭 루프. 사용법: /transit-algo [--topic dp] [--target 카카오] [--drill] [--mock]"
+description: "코딩 테스트 학습. 개념 → 퀴즈 → 문제 풀이 → 코드 실행 → 코칭 루프. 사용법: /pivot-algo [--topic dp] [--target 카카오] [--drill] [--mock]"
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Bash, Glob, Grep, WebSearch]
 ---
 
-# DevTransit Algo — 코딩 테스트 학습
+# DevPivot Algo — 코딩 테스트 학습
 
 개념 학습 → 개념 퀴즈 → 문제 풀이 → 코드 실행/테스트 → 코칭의 완전한 학습 루프를 CLI에서 제공합니다.
 
 ## 사용법
 
 ```
-/transit-algo                     # 현재 수준 기반 추천 토픽
-/transit-algo --topic dp          # 특정 주제 집중
-/transit-algo --target 카카오      # 기업 맞춤 문제 세트
-/transit-algo --drill             # 약점 영역 반복 드릴
-/transit-algo --mock              # 시간 제한 모의고사
-/transit-algo --review            # 풀었던 문제 복습
+/pivot-algo                     # 현재 수준 기반 추천 토픽
+/pivot-algo --topic dp          # 특정 주제 집중
+/pivot-algo --target 카카오      # 기업 맞춤 문제 세트
+/pivot-algo --drill             # 약점 영역 반복 드릴
+/pivot-algo --mock              # 시간 제한 모의고사
+/pivot-algo --review            # 풀었던 문제 복습
 ```
 
 ## 데이터 경로
 
-- 풀이 기록: `~/.claude/transit/algo/solved.json`
-- 약점 토픽: `~/.claude/transit/algo/weak_topics.json`
-- 문제 캐시: `~/.claude/transit/algo/problems/`
-- 프로필: `~/.claude/transit/profile.json`
-- 진행률: `~/.claude/transit/progress.json`
+- 풀이 기록: `~/.claude/pivot/algo/solved.json`
+- 약점 토픽: `~/.claude/pivot/algo/weak_topics.json`
+- 문제 캐시: `~/.claude/pivot/algo/problems/`
+- 프로필: `~/.claude/pivot/profile.json`
+- 진행률: `~/.claude/pivot/progress.json`
 
 ## 알고리즘 토픽 목록
 
@@ -246,7 +246,7 @@ Q3. 피보나치를 DP로 풀면 시간복잡도는?
 사용자가 채팅으로 코드를 입력하면 받아서 임시 파일로 저장:
 ```bash
 # 임시 파일 생성
-echo '{사용자 코드}' > /tmp/transit_solution.py
+echo '{사용자 코드}' > /tmp/pivot_solution.py
 ```
 
 **방법 B: 파일 경로**
@@ -258,10 +258,10 @@ Bash로 사용자 코드를 실행합니다:
 
 ```bash
 # Python 예시
-echo '{입력}' | python3 /tmp/transit_solution.py
+echo '{입력}' | python3 /tmp/pivot_solution.py
 
 # JavaScript 예시
-echo '{입력}' | node /tmp/transit_solution.js
+echo '{입력}' | node /tmp/pivot_solution.js
 
 # Java 예시
 javac /tmp/Solution.java && echo '{입력}' | java -cp /tmp Solution
@@ -316,7 +316,7 @@ javac /tmp/Solution.java && echo '{입력}' | java -cp /tmp Solution
 
 ### Phase 7: 학습 기록 저장
 
-`~/.claude/transit/algo/solved.json`에 추가:
+`~/.claude/pivot/algo/solved.json`에 추가:
 
 ```json
 {
@@ -389,7 +389,7 @@ AskUserQuestion으로:
 
 ## --target 모드 (기업 맞춤)
 
-1. `~/.claude/transit/targets/{기업명}.md` 읽기
+1. `~/.claude/pivot/targets/{기업명}.md` 읽기
 2. 해당 기업의 코테 플랫폼/난이도/빈출 유형 파악
 3. 맞춤 문제 세트 구성
 4. 기업 특화 팁 함께 제공
@@ -397,5 +397,5 @@ AskUserQuestion으로:
 ## 주의사항
 - 코드 실행은 Bash로 로컬에서 수행합니다. Python3, Node.js 등이 설치되어 있어야 합니다.
 - 문제는 AI가 생성하므로 실제 코테 문제와 다를 수 있습니다.
-- 학습 기록은 모두 로컬(`~/.claude/transit/`)에 저장됩니다.
+- 학습 기록은 모두 로컬(`~/.claude/pivot/`)에 저장됩니다.
 - 시간복잡도/공간복잡도 분석은 AI 기반이므로 참고용입니다.

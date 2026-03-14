@@ -1,4 +1,4 @@
-# DevTransit
+# DevPivot
 
 **AI 기반 개발자 이직 준비 시스템**
 
@@ -22,10 +22,10 @@ Claude Code에서:
 
 ```bash
 # 1. 마켓플레이스 추가
-/plugin marketplace add Jeong-jeong/devtransit
+/plugin marketplace add Jeong-jeong/devpivot
 
 # 2. 플러그인 설치
-/plugin install transit@devtransit
+/plugin install pivot@devpivot
 ```
 
 ## 시작하기
@@ -33,7 +33,7 @@ Claude Code에서:
 설치 후 이것만 실행하세요:
 
 ```
-/transit:start
+/pivot:start
 ```
 
 프로필 설정 → 기업 리서치 → 로드맵 생성 → 대시보드까지 순서대로 안내합니다.
@@ -43,21 +43,21 @@ Claude Code에서:
 
 | 명령어 | 설명 | 사용 예시 |
 |--------|------|-----------|
-| `/transit:start` | **시작** — 설정~대시보드 올인원 | `/transit:start` |
-| `/transit:dashboard` | 대시보드 — 전체 진행 현황 | `/transit:dashboard` |
-| `/transit:setup` | 초기 프로필 설정 | `/transit:setup` |
-| `/transit:plan` | 맞춤 로드맵 생성 | `/transit:plan` |
-| `/transit:target` | 목표 기업 리서치 | `/transit:target 토스` |
-| `/transit:algo` | 코딩 테스트 학습 | `/transit:algo --topic dp` |
-| `/transit:cs` | CS 지식 퀴즈 | `/transit:cs --topic 네트워크` |
-| `/transit:mock` | AI 모의 면접 | `/transit:mock --type tech --target 카카오` |
-| `/transit:resume` | 이력서 분석 & 코칭 | `/transit:resume ./이력서.pdf` |
-| `/transit:review` | 주간 리뷰 | `/transit:review` |
-| `/transit:debrief` | 면접 복기 기록 | `/transit:debrief 카카오` |
+| `/pivot:start` | **시작** — 설정~대시보드 올인원 | `/pivot:start` |
+| `/pivot:dashboard` | 대시보드 — 전체 진행 현황 | `/pivot:dashboard` |
+| `/pivot:setup` | 초기 프로필 설정 | `/pivot:setup` |
+| `/pivot:plan` | 맞춤 로드맵 생성 | `/pivot:plan` |
+| `/pivot:target` | 목표 기업 리서치 | `/pivot:target 토스` |
+| `/pivot:algo` | 코딩 테스트 학습 | `/pivot:algo --topic dp` |
+| `/pivot:cs` | CS 지식 퀴즈 | `/pivot:cs --topic 네트워크` |
+| `/pivot:mock` | AI 모의 면접 | `/pivot:mock --type tech --target 카카오` |
+| `/pivot:resume` | 이력서 분석 & 코칭 | `/pivot:resume ./이력서.pdf` |
+| `/pivot:review` | 주간 리뷰 | `/pivot:review` |
+| `/pivot:debrief` | 면접 복기 기록 | `/pivot:debrief 카카오` |
 
 ## 스킬 상세
 
-### `/transit:algo` — 코딩 테스트 학습
+### `/pivot:algo` — 코딩 테스트 학습
 
 완전한 학습 루프를 제공합니다:
 
@@ -71,7 +71,7 @@ Claude Code에서:
 - `--target 카카오` — 기업 맞춤 난이도
 - `--review` — 틀렸던 문제 복습
 
-### `/transit:cs` — CS 지식 퀴즈
+### `/pivot:cs` — CS 지식 퀴즈
 
 면접관처럼 꼬리질문으로 깊이 파고듭니다:
 
@@ -83,7 +83,7 @@ Claude Code에서:
 - `--review` — 복습 큐에 있는 개념 복습
 - `--save` — 대화 중 배운 CS 개념 자동 저장
 
-### `/transit:mock` — AI 모의 면접
+### `/pivot:mock` — AI 모의 면접
 
 실제 면접과 유사한 환경을 시뮬레이션합니다:
 
@@ -99,10 +99,10 @@ Claude Code에서:
 
 ## 데이터 저장 경로
 
-모든 데이터는 `~/.claude/transit/`에 저장됩니다:
+모든 데이터는 `~/.claude/pivot/`에 저장됩니다:
 
 ```
-~/.claude/transit/
+~/.claude/pivot/
 ├── profile.json          # 프로필 (연차, 직무, 목표 기업)
 ├── progress.json         # 전체 진행률
 ├── roadmap.md            # 학습 로드맵
@@ -133,10 +133,10 @@ Claude Code에서:
 ### 대시보드
 
 ```
-> /transit:dashboard
+> /pivot:dashboard
 
 ╔══════════════════════════════════════╗
-║         DevTransit 대시보드          ║
+║         DevPivot 대시보드          ║
 ╠══════════════════════════════════════╣
 ║  Day 15 / 180                       ║
 ║  전체 진행률: ████████░░ 42%         ║
@@ -155,7 +155,7 @@ Claude Code에서:
 ### 코딩 테스트 학습
 
 ```
-> /transit:algo --topic hash
+> /pivot:algo --topic hash
 
 📚 해시(Hash) 핵심 개념
 ━━━━━━━━━━━━━━━━━━━━━
@@ -172,13 +172,13 @@ Q: 해시 충돌이 발생했을 때 체이닝과 개방 주소법의 차이를 
 ## FAQ
 
 **Q: 다른 사람의 학습 데이터와 충돌하나요?**
-A: 아니요. 모든 데이터는 각 사용자의 `~/.claude/transit/`에 로컬로 저장됩니다.
+A: 아니요. 모든 데이터는 각 사용자의 `~/.claude/pivot/`에 로컬로 저장됩니다.
 
 **Q: 기존 프로필을 수정하고 싶어요.**
-A: `/transit:setup`을 다시 실행하면 기존 프로필을 수정할 수 있습니다.
+A: `/pivot:setup`을 다시 실행하면 기존 프로필을 수정할 수 있습니다.
 
 **Q: 특정 기업에 맞춘 준비가 가능한가요?**
-A: `/transit:target 기업명`으로 리서치 후, `/transit:plan`으로 맞춤 로드맵을 생성하세요.
+A: `/pivot:target 기업명`으로 리서치 후, `/pivot:plan`으로 맞춤 로드맵을 생성하세요.
 
 ## License
 

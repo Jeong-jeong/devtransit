@@ -1,9 +1,9 @@
 ---
-description: "DevTransit 대시보드. 이직 준비 전체 진행 상황을 한눈에 보여줍니다."
+description: "DevPivot 대시보드. 이직 준비 전체 진행 상황을 한눈에 보여줍니다."
 allowed-tools: [Read, Glob, Bash]
 ---
 
-# DevTransit — 메인 대시보드
+# DevPivot — 메인 대시보드
 
 이직 준비 전체 현황을 한눈에 보여주는 대시보드입니다.
 
@@ -12,13 +12,13 @@ allowed-tools: [Read, Glob, Bash]
 ### 1. 데이터 로드
 
 다음 파일들을 읽어옵니다:
-- `~/.claude/transit/profile.json` — 프로필
-- `~/.claude/transit/progress.json` — 진행률
-- `~/.claude/transit/algo/solved.json` — 코테 풀이 기록
-- `~/.claude/transit/cs/mastered.json` — CS 마스터 토픽
-- `~/.claude/transit/cs/review_queue.json` — CS 복습 큐
+- `~/.claude/pivot/profile.json` — 프로필
+- `~/.claude/pivot/progress.json` — 진행률
+- `~/.claude/pivot/algo/solved.json` — 코테 풀이 기록
+- `~/.claude/pivot/cs/mastered.json` — CS 마스터 토픽
+- `~/.claude/pivot/cs/review_queue.json` — CS 복습 큐
 
-프로필이 없으면: "아직 설정이 안 되어 있어요. `/transit-setup`으로 시작하세요!" 안내.
+프로필이 없으면: "아직 설정이 안 되어 있어요. `/pivot-setup`으로 시작하세요!" 안내.
 
 ### 2. 대시보드 출력
 
@@ -29,7 +29,7 @@ mock/sessions/ 디렉토리의 파일 수로 모의 면접 횟수 확인.
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  DevTransit 대시보드         Day {N} / {목표일수}
+  DevPivot 대시보드         Day {N} / {목표일수}
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 📊 전체 진행률: {프로그레스바} {퍼센트}%
@@ -58,15 +58,15 @@ mock/sessions/ 디렉토리의 파일 수로 모의 면접 횟수 확인.
   □ {기타 추천}
 
 ━━━━ 명령어 가이드 ━━━━
-  /transit-setup              프로필 설정/수정
-  /transit-target <기업>      기업 리서치
-  /transit-plan               로드맵 생성
-  /transit-algo               코딩 테스트 학습
-  /transit-cs                 CS 퀴즈
-  /transit-mock               모의 면접
-  /transit-resume             이력서 분석
-  /transit-review             주간 리뷰
-  /transit-debrief            면접 복기
+  /pivot-setup              프로필 설정/수정
+  /pivot-target <기업>      기업 리서치
+  /pivot-plan               로드맵 생성
+  /pivot-algo               코딩 테스트 학습
+  /pivot-cs                 CS 퀴즈
+  /pivot-mock               모의 면접
+  /pivot-resume             이력서 분석
+  /pivot-review             주간 리뷰
+  /pivot-debrief            면접 복기
 ```
 
 ### 3. 진행률 계산 로직

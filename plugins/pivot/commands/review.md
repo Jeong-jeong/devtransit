@@ -3,7 +3,7 @@ description: "주간 리뷰. 한 주간의 학습 진행 상황을 분석하고 
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
 ---
 
-# DevTransit Review — 주간 리뷰
+# DevPivot Review — 주간 리뷰
 
 한 주간의 학습 데이터를 분석하고 피드백과 다음 주 계획을 제공합니다.
 
@@ -13,18 +13,18 @@ allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
 
 다음 파일들을 읽어 한 주간의 활동을 파악합니다:
 
-- `~/.claude/transit/profile.json` — 프로필 및 목표
-- `~/.claude/transit/progress.json` — 전체 진행률
-- `~/.claude/transit/algo/solved.json` — 이번 주 풀은 문제
-- `~/.claude/transit/algo/weak_topics.json` — 약점 토픽 변화
-- `~/.claude/transit/cs/mastered.json` — CS 마스터 토픽
-- `~/.claude/transit/cs/review_queue.json` — 복습 큐 상태
-- `~/.claude/transit/cs/quiz_history.json` — CS 퀴즈 기록
-- `~/.claude/transit/mock/sessions/` — 모의 면접 세션 (Glob으로 이번 주 파일 확인)
-- `~/.claude/transit/roadmap.md` — 로드맵 (있으면)
+- `~/.claude/pivot/profile.json` — 프로필 및 목표
+- `~/.claude/pivot/progress.json` — 전체 진행률
+- `~/.claude/pivot/algo/solved.json` — 이번 주 풀은 문제
+- `~/.claude/pivot/algo/weak_topics.json` — 약점 토픽 변화
+- `~/.claude/pivot/cs/mastered.json` — CS 마스터 토픽
+- `~/.claude/pivot/cs/review_queue.json` — 복습 큐 상태
+- `~/.claude/pivot/cs/quiz_history.json` — CS 퀴즈 기록
+- `~/.claude/pivot/mock/sessions/` — 모의 면접 세션 (Glob으로 이번 주 파일 확인)
+- `~/.claude/pivot/roadmap.md` — 로드맵 (있으면)
 
 데이터가 없는 항목은 "아직 활동 없음"으로 표시합니다.
-프로필이 없으면 `/transit-setup`을 안내합니다.
+프로필이 없으면 `/pivot-setup`을 안내합니다.
 
 ### 2. 주간 성과 분석
 
@@ -32,7 +32,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  DevTransit 주간 리뷰       {날짜범위}
+  DevPivot 주간 리뷰       {날짜범위}
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 📊 이번 주 요약
@@ -110,7 +110,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
   목: {구체적 태스크}
   금: {구체적 태스크}
   토: {구체적 태스크}
-  일: 주간 리뷰 (/transit-review)
+  일: 주간 리뷰 (/pivot-review)
 
 💡 이번 주 팁
   "{상황에 맞는 동기부여 또는 전략 조언}"
@@ -131,7 +131,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Edit, Glob, Bash]
 ### 7. 저장
 
 리뷰 결과를 저장합니다:
-- `~/.claude/transit/reviews/{날짜}_weekly.md` — 주간 리뷰 기록
+- `~/.claude/pivot/reviews/{날짜}_weekly.md` — 주간 리뷰 기록
 - `progress.json` 업데이트 — lastReviewDate, weeklyStats 갱신
 - `roadmap.md` 업데이트 — 사용자 피드백 반영하여 다음 주 계획 조정
 

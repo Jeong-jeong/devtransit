@@ -1,17 +1,17 @@
 ---
-description: "DevTransit 초기 프로필 설정. 이직 준비를 위한 기본 정보를 수집합니다."
+description: "DevPivot 초기 프로필 설정. 이직 준비를 위한 기본 정보를 수집합니다."
 allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob]
 ---
 
-# DevTransit Setup — 초기 프로필 설정
+# DevPivot Setup — 초기 프로필 설정
 
-이직 준비를 위한 프로필을 설정합니다. AskUserQuestion을 사용하여 대화형으로 정보를 수집하고, `~/.claude/transit/profile.json`에 저장합니다.
+이직 준비를 위한 프로필을 설정합니다. AskUserQuestion을 사용하여 대화형으로 정보를 수집하고, `~/.claude/pivot/profile.json`에 저장합니다.
 
 ## 실행 프로세스
 
 ### 1. 기존 프로필 확인
 
-먼저 `~/.claude/transit/profile.json`이 존재하는지 확인합니다.
+먼저 `~/.claude/pivot/profile.json`이 존재하는지 확인합니다.
 - 존재하면: 기존 프로필을 보여주고 수정할지 새로 만들지 물어봅니다.
 - 없으면: 새 프로필 생성을 시작합니다.
 
@@ -77,13 +77,13 @@ allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob]
 }
 ```
 
-저장 경로: `~/.claude/transit/profile.json`
+저장 경로: `~/.claude/pivot/profile.json`
 
 ### 4. 디렉토리 초기화
 
 필요한 디렉토리가 없으면 생성합니다:
 ```bash
-mkdir -p ~/.claude/transit/{targets,algo/problems,cs,mock/sessions,resume,debriefs}
+mkdir -p ~/.claude/pivot/{targets,algo/problems,cs,mock/sessions,resume,debriefs}
 ```
 
 ### 5. 초기 progress.json 생성
@@ -115,13 +115,13 @@ mkdir -p ~/.claude/transit/{targets,algo/problems,cs,mock/sessions,resume,debrie
 }
 ```
 
-저장 경로: `~/.claude/transit/progress.json`
+저장 경로: `~/.claude/pivot/progress.json`
 
 ### 6. 완료 메시지
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  DevTransit 설정 완료!
+  DevPivot 설정 완료!
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 프로필 요약:
@@ -133,12 +133,12 @@ mkdir -p ~/.claude/transit/{targets,algo/problems,cs,mock/sessions,resume,debrie
   기업: [targetCompanies]
 
 다음 단계:
-  /transit-target <기업명>  → 목표 기업 리서치
-  /transit-plan            → 맞춤 로드맵 생성
-  /transit-algo            → 코딩 테스트 학습 시작
+  /pivot-target <기업명>  → 목표 기업 리서치
+  /pivot-plan            → 맞춤 로드맵 생성
+  /pivot-algo            → 코딩 테스트 학습 시작
 ```
 
 ## 주의사항
-- 모든 데이터는 `~/.claude/transit/`에 로컬 저장됩니다.
-- 프로필은 언제든 `/transit-setup`을 다시 실행하여 수정할 수 있습니다.
+- 모든 데이터는 `~/.claude/pivot/`에 로컬 저장됩니다.
+- 프로필은 언제든 `/pivot-setup`을 다시 실행하여 수정할 수 있습니다.
 - 한국어로 모든 안내를 진행합니다.
