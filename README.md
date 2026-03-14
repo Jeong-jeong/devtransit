@@ -1,4 +1,4 @@
-# Pivot
+# Pivott
 
 **AI 기반 개발자 이직 준비 시스템**
 
@@ -25,7 +25,7 @@ Claude Code에서:
 /plugin marketplace add Jeong-jeong/pivott
 
 # 2. 플러그인 설치
-/plugin install pivot@pivot
+/plugin install pivott@pivott
 ```
 
 ## 시작하기
