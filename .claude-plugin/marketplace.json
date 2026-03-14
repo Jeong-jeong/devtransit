@@ -1,5 +1,5 @@
 {
-  "name": "pivot",
+  "name": "pivott",
   "owner": {
     "name": "Jeong-jeong"
   },
@@ -8,8 +8,8 @@
   },
   "plugins": [
     {
-      "name": "pivot",
-      "source": "./plugins/pivot",
+      "name": "pivott",
+      "source": "./plugins/pivott",
       "description": "AI 기반 개발자 이직 준비 시스템. 코딩 테스트, CS 지식, 모의 면접, 이력서 코칭을 Claude Code slash command로 관리합니다.",
       "version": "1.0.0",
       "author": {

@@ -1,25 +1,25 @@
 ---
-description: "목표 기업 리서치. 채용 공고, 코테 정보, 면접 방식을 조사합니다. 사용법: /pivot:target 카카오"
+description: "목표 기업 리서치. 채용 공고, 코테 정보, 면접 방식을 조사합니다. 사용법: /pivott:target 카카오"
 allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, Grep, WebSearch, WebFetch, Task]
 ---
 
-# Pivot Target — 목표 기업 리서치
+# Pivott Target — 목표 기업 리서치
 
-목표 기업의 채용 정보를 웹에서 조사하여 `~/.claude/pivot/targets/`에 저장합니다.
+목표 기업의 채용 정보를 웹에서 조사하여 `~/.claude/pivott/targets/`에 저장합니다.
 
 ## 사용법
 
 ```
-/pivot:target <기업명>
-/pivot:target           # 프로필의 목표 기업 순서대로 리서치
+/pivott:target <기업명>
+/pivott:target           # 프로필의 목표 기업 순서대로 리서치
 ```
 
 ## 실행 프로세스
 
 ### 1. 프로필 확인
 
-`~/.claude/pivot/profile.json`을 읽어 사용자의 직무/스택 정보를 파악합니다.
-프로필이 없으면 `/pivot:setup`을 먼저 실행하라고 안내합니다.
+`~/.claude/pivott/profile.json`을 읽어 사용자의 직무/스택 정보를 파악합니다.
+프로필이 없으면 `/pivott:setup`을 먼저 실행하라고 안내합니다.
 
 ### 2. 기업 정보 웹 검색
 
@@ -81,7 +81,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, Grep, WebSearch, WebFe
 
 ### 4. 파일 저장
 
-`~/.claude/pivot/targets/{기업명}.md`에 저장합니다.
+`~/.claude/pivott/targets/{기업명}.md`에 저장합니다.
 
 ### 5. 프로필 업데이트
 
@@ -91,7 +91,7 @@ allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, Grep, WebSearch, WebFe
 
 ```
 ✅ {기업명} 리서치 완료!
-저장: ~/.claude/pivot/targets/{기업명}.md
+저장: ~/.claude/pivott/targets/{기업명}.md
 
 주요 발견:
   코테: {플랫폼} / {난이도}
@@ -99,8 +99,8 @@ allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, Grep, WebSearch, WebFe
   매칭도: {★ 평가}
 
 다음:
-  /pivot:target <다음기업>  → 다른 기업 리서치
-  /pivot:plan              → 로드맵 생성
+  /pivott:target <다음기업>  → 다른 기업 리서치
+  /pivott:plan              → 로드맵 생성
 ```
 
 ## 이미 리서치된 기업
@@ -113,4 +113,4 @@ allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, Grep, WebSearch, WebFe
 ## 주의사항
 - 웹 검색 결과는 100% 정확하지 않을 수 있으므로 "후기 기반" 등 출처를 명시합니다.
 - 채용 공고는 시점에 따라 달라질 수 있으므로 조사일을 반드시 기록합니다.
-- 기존 리서치 문서(`~/.claude/pivot/RESEARCH.md`)에 해당 기업 정보가 있으면 함께 참고합니다.
+- 기존 리서치 문서(`~/.claude/pivott/RESEARCH.md`)에 해당 기업 정보가 있으면 함께 참고합니다.

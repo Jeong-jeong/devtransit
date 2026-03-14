@@ -1,27 +1,27 @@
 ---
-description: "AI 모의 면접. 기술/행동/시스템디자인 면접을 시뮬레이션합니다. 사용법: /pivot:mock [--type tech|behavioral|design] [--target 카카오]"
+description: "AI 모의 면접. 기술/행동/시스템디자인 면접을 시뮬레이션합니다. 사용법: /pivott:mock [--type tech|behavioral|design] [--target 카카오]"
 allowed-tools: [AskUserQuestion, Read, Write, Edit, Bash, Glob]
 ---
 
-# Pivot Mock — AI 모의 면접
+# Pivott Mock — AI 모의 면접
 
 목표 기업 스타일에 맞는 모의 면접을 AskUserQuestion 기반으로 시뮬레이션합니다.
 
 ## 사용법
 
 ```
-/pivot:mock                          # 종합 면접
-/pivot:mock --type tech              # 기술 면접만
-/pivot:mock --type behavioral        # 행동(컬처핏) 면접만
-/pivot:mock --type design            # 시스템 디자인 면접만
-/pivot:mock --target 카카오           # 기업 맞춤 면접
-/pivot:mock --resume ./resume.md     # 이력서 기반 면접
+/pivott:mock                          # 종합 면접
+/pivott:mock --type tech              # 기술 면접만
+/pivott:mock --type behavioral        # 행동(컬처핏) 면접만
+/pivott:mock --type design            # 시스템 디자인 면접만
+/pivott:mock --target 카카오           # 기업 맞춤 면접
+/pivott:mock --resume ./resume.md     # 이력서 기반 면접
 ```
 
 ## 데이터 경로
 
-- 세션 기록: `~/.claude/pivot/mock/sessions/{날짜}_{기업}_{유형}.md`
-- 피드백: `~/.claude/pivot/mock/feedback.json`
+- 세션 기록: `~/.claude/pivott/mock/sessions/{날짜}_{기업}_{유형}.md`
+- 피드백: `~/.claude/pivott/mock/feedback.json`
 
 ## 실행 프로세스
 
@@ -39,7 +39,7 @@ AskUserQuestion으로 면접 모드 선택:
 
 `--target`이 있으면 해당 기업의 targets 파일을 읽어 면접 스타일을 맞춥니다.
 
-`--resume` 또는 `~/.claude/pivot/resume/base.md`가 있으면 이력서 기반 질문을 생성합니다.
+`--resume` 또는 `~/.claude/pivott/resume/base.md`가 있으면 이력서 기반 질문을 생성합니다.
 
 ### 2. 면접 진행
 
@@ -154,7 +154,7 @@ AskUserQuestion으로 면접 모드 선택:
 ### 5. 기록 저장
 
 세션 내용과 피드백을 저장:
-- `~/.claude/pivot/mock/sessions/{날짜}_{기업}_{유형}.md`
+- `~/.claude/pivott/mock/sessions/{날짜}_{기업}_{유형}.md`
 - `feedback.json`에 누적 점수 업데이트
 - `progress.json` 업데이트
 

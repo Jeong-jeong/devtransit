@@ -3,7 +3,7 @@ description: "이직 준비 올인원 시작. 프로필 설정 → 기업 리서
 allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, WebSearch, WebFetch]
 ---
 
-# Pivot — 시작
+# Pivott — 시작
 
 이직 준비를 처음부터 끝까지 안내하는 단일 진입점입니다.
 현재 상태를 파악하고, 아직 안 된 단계부터 순서대로 진행합니다.
@@ -16,10 +16,10 @@ allowed-tools: [AskUserQuestion, Read, Write, Bash, Glob, WebSearch, WebFetch]
 
 | 단계 | 파일 | 의미 |
 |------|------|------|
-| 프로필 | `~/.claude/pivot/profile.json` | 기본 정보 설정 완료 |
-| 목표 기업 | `~/.claude/pivot/targets/` 디렉토리 내 .md 파일 | 기업 리서치 완료 |
-| 로드맵 | `~/.claude/pivot/roadmap.md` | 학습 계획 수립 완료 |
-| 학습 기록 | `~/.claude/pivot/progress.json` | 학습 진행 중 |
+| 프로필 | `~/.claude/pivott/profile.json` | 기본 정보 설정 완료 |
+| 목표 기업 | `~/.claude/pivott/targets/` 디렉토리 내 .md 파일 | 기업 리서치 완료 |
+| 로드맵 | `~/.claude/pivott/roadmap.md` | 학습 계획 수립 완료 |
+| 학습 기록 | `~/.claude/pivott/progress.json` | 학습 진행 중 |
 
 ### 2. 단계별 분기
 
@@ -42,10 +42,10 @@ AskUserQuestion을 사용하여 대화형으로 정보를 수집합니다:
 - 목표 기업 유형 (대기업 / 유니콘·스타트업 / 외국계 / 아직 모름)
 - 목표 기업 (구체적으로 입력)
 
-수집 완료 후 `~/.claude/pivot/profile.json`에 저장합니다.
+수집 완료 후 `~/.claude/pivott/profile.json`에 저장합니다.
 필요한 디렉토리도 함께 생성합니다:
 ```
-~/.claude/pivot/
+~/.claude/pivott/
 ├── algo/
 ├── cs/
 ├── targets/
@@ -86,7 +86,7 @@ AskUserQuestion으로 확인 후, WebSearch를 사용하여 각 기업의 채용
 5. `{기업명} 잡플래닛 개발`
 6. `site:wanted.co.kr {기업명}`
 
-결과를 마크다운으로 정리하여 `~/.claude/pivot/targets/{기업명}.md`에 저장합니다.
+결과를 마크다운으로 정리하여 `~/.claude/pivott/targets/{기업명}.md`에 저장합니다.
 
 리서치 완료 후 다음 단계로 자동 진행합니다.
 
@@ -100,7 +100,7 @@ profile.json, targets/*.md, progress.json을 읽고 맞춤 로드맵을 생성�
 - 6개월 이내: 균형 모드 (코테 40%, CS 20%, 면접 20%, 이력서 20%)
 - 천천히: 여유 모드 (코테 30%, CS 30%, 면접 20%, 이력서 20%)
 
-주차별 계획과 일일 루틴을 포함한 로드맵을 `~/.claude/pivot/roadmap.md`에 저장합니다.
+주차별 계획과 일일 루틴을 포함한 로드맵을 `~/.claude/pivott/roadmap.md`에 저장합니다.
 
 #### 모든 설정 완료 → 대시보드
 
@@ -108,7 +108,7 @@ profile.json, targets/*.md, progress.json을 읽고 맞춤 로드맵을 생성�
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  Pivot 대시보드         Day {N} / {목표일수}
+  Pivott 대시보드         Day {N} / {목표일수}
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 📊 전체 진행률: {프로그레스바} {퍼센트}%
@@ -133,12 +133,12 @@ profile.json, targets/*.md, progress.json을 읽고 맞춤 로드맵을 생성�
   □ {기타 추천}
 
 ━━━━ 명령어 가이드 ━━━━
-  /pivot:algo               코딩 테스트 학습
-  /pivot:cs                 CS 퀴즈
-  /pivot:mock               모의 면접
-  /pivot:resume             이력서 분석
-  /pivot:review             주간 리뷰
-  /pivot:debrief            면접 복기
+  /pivott:algo               코딩 테스트 학습
+  /pivott:cs                 CS 퀴즈
+  /pivott:mock               모의 면접
+  /pivott:resume             이력서 분석
+  /pivott:review             주간 리뷰
+  /pivott:debrief            면접 복기
 ```
 
 진행률 계산:
@@ -155,10 +155,10 @@ dayCount는 startDate와 오늘 날짜 차이로 계산합니다.
 대시보드 표시 후, 사용자에게 다음 행동을 제안합니다:
 
 AskUserQuestion으로 선택지를 제공합니다:
-- "코딩 테스트 풀기" → `/pivot:algo` 안내
-- "CS 공부하기" → `/pivot:cs` 안내
-- "모의 면접 해보기" → `/pivot:mock` 안내
-- "이력서 준비하기" → `/pivot:resume` 안내
+- "코딩 테스트 풀기" → `/pivott:algo` 안내
+- "CS 공부하기" → `/pivott:cs` 안내
+- "모의 면접 해보기" → `/pivott:mock` 안내
+- "이력서 준비하기" → `/pivott:resume` 안내
 - "그냥 볼게요" → 종료
 
 ## 주의사항
